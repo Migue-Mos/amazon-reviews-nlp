@@ -1,0 +1,20 @@
+# Data
+data/raw/*
+data/preprocessed/*
+data/processed/*
+
+# Models
+*.pkl
+*.joblib
+*.bin
+
+# Python
+__pycache__/
+*.pyc
+.env
+.venv
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
