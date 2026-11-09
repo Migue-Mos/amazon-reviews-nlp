@@ -2,7 +2,7 @@
 # Data manipulation & visualization
 # -----------------------------
 pandas==2.1.0
-numpy==1.26.5
+numpy==1.26.4
 matplotlib==3.8.1
 seaborn==0.12.3
 nbformat>=4.2.0
@@ -26,7 +26,7 @@ nltk==3.8.1
 sentence-transformers==2.2.2
 transformers==4.36.2
 bertopic==0.14.1
-umap-learn==0.9.1
+umap-learn==0.5.1
 hdbscan==0.8.31
 
 # -----------------------------
